@@ -1,28 +1,28 @@
-# GravshipExport
-Update/Rewrite of my previous Gravship export mod, much easier now and instead of building a lot of hard to understand XML just click a few buttons and have the game generate it for you !
+# XCOM Ships
+A mod **heavily** inspired by the classic UFO: Enemy Unknown game, I've taken a few of the alien ships in that game and converted them to Rimworld style.
 
-## Features
-* Export your Gravship direct from in game, includes all buildings and attached things, but not Pawns or Items (**<ins>HINT</ins>** Make sure you have some Shelves on ships you export (might even need some Vanilla ones) otherwise your starting items might not spawn !
-* Pick a Gravship you've exported, from my built in examples or from other people who've made a mod from a ship they've designed and start the game with that Gravship instead !
-* Take a ship you've exported and export it further to be it's own mod ! The exporter builds your About.xml and if there's already a preview image for your ship will copy it into the right place with the right name for you, You can then publish that to the steam workshop yourself to share with others :)
-* Preview images when available
-* Platform will be extended all around the ship at start, so even larger ships should be supported, obviously there will be a limit however due to map edges and the starting map being quite small
+Most of the ships in the game are multi level so this isn't a direct 1:1 reproduction (also getting each cell to map to a cell in X-Com either didn't feel right or just plain didn't work since X-Com walls don't take up space)
 
-## Mod Compatibility
-In theory it should be compatible with everything, if you're using an exported mod from someone else then you will need any mods they decided to include on the ship otherwise the thing won't spawn and might throw an error.
+What this also adds as a vital part of Sectoid craft design are Thrusters that can be inside the gravship, I've styled them after the Power Cores on the ship in game and so they also provide 500w of power, but this means that each gravship is fully sealed.
+These thrusters work just the same as the normal small thruster and can be built after discovery Standard Gravtech costing 250 Steel, 5 Components and 200 Uranium(Without adding Elerium to the game which feels beyond this mod I'm just using a rareish resource)
 
-## Known Issues
-* It's annoying but I can't seem to get the game to take a screenshot of your Gravship itself, There's some guidance in the UI for where to place a screenshot you can take but if anyone know's how to do this please help out :D
-* You can't save floors :( The way base game RimWorlds spawning works for the initial Gravship you can only place one TerrainDef and that [i]has[/i] to be the Substructure, I might be able to fix this one day but for now consider it a flaw in the "Gravship Exporter Customer Service Division", they just don't like carpets
-* When your ship spawns any rooms without a pawn in them will show as unexplored, time to walk around and discover what your ship came with, hey look, a cup holder !
+Needs my other mod [Gravship Exporter](https://steamcommunity.com/sharedfiles/filedetails/?id=3576790938]) to be added to your game at which point you can start your adventure with one of these alien vessels.
 
-# The Point Of This Mod
-As with all my mods I made this for myself and decided to share it, I wanted a simple and easy way to start with a nicer ship at the beginning, I won't be adding any major features like delayed ship spawning etc. Yes this mod can make your play through incredibly easy, but you could also make it harder, it's up to you !
+# Ship Details
 
-# Future Plans
-* Get automatic screenshots working
-* Enable a "Random Ship" mode where you can select a few ships and the game will pick one at random for each game start.
+## Abductor
+In game a double level large craft, in Rimworld a strangely shaped moderate sized Gravship, includes 4 hospital beds as a nod to the expermentation room in the original game
 
-# Source Code
-As always all my source code available for anyone else to use, copy, learn from, whatever
-https://github.com/JohnCannon87/RimworldCustomShipStart
+## Large Scout
+In game a single level medium craft, in Rimworld a cross shaped Gravship with nothing special, a few mores shelves than a default Gravship and some smaller rooms that could be turned into Bedrooms etc. easily
+
+## Medium Scout
+In game the smallest ship you'll encounter (other than the 1 Alien Small Scout), in Rimworld a small ship, containing a few more shelves and a larger fuel tank compared to vanilla, also has a few extra strangely placed chairs as a reference to the original games chairs on this ship
+
+## Supply Ship
+In game a very large triple level ship, in Rimworld I took the middle floor and added doors from the lower floor to create a figure of eight shaped ship with an incredible amount of shelving space (It is a Supply Ship after all) again in a nod to the original game, includes 2 Hospital Beds as a reference to "reproduction chambers" and a Kitchen Stove in reference to alien food conainers.
+
+## Terror Ship
+In game a large double level ship with double doors to transport the larger terror aliens you meet, in Rimworld this is the only armed ship in this series (Two autocannons), it's also the largest in foot print, needing one grav extender (though having 2 for symmetry) and having heavy Double security doors (I may at some point see if I can extend this ship so that if you have anomaly it comes with some containment facilities as referenced but my goal was for this pack to work with only Odyssey if that's all the user has)
+
+All credit for the included screenshots to MicroProse and Mythos Games.
