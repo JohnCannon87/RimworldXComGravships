@@ -1,0 +1,3929 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<GravshipExport.ShipLayoutDefV2>
+  <rows>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>SectoidThruster</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Door</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Door</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ChemfuelTank</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Shelf</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Shelf</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>3</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PilotConsole</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>3</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>DiningChair</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>3</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Door</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>3</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Autodoor</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>3</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Shelf</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>2</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>2</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>2</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ShelfSmall</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>2</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Shelf</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>2</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>Door</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>1</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>ChemfuelTank</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>SectoidThruster</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+    <li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+      <li IsNull="True" />
+    </li>
+  </rows>
+  <width>21</width>
+  <height>22</height>
+  <gravEngineX>10</gravEngineX>
+  <gravEngineZ>11</gravEngineZ>
+  <defName>Sectoid_Large_Scout</defName>
+  <label>Sectoid Large Scout</label>
+  <description>Inspired by the game UFO: Enemy Unknown, uses Sectoid Thrusters that also provide some power and work indoors
+
+The largest alien scout craft is a general purpose vessel that is used in all types of alien mission. - UFOpaedia</description>
+  <descriptionHyperlinks IsNull="True" />
+  <ignoreIllegalLabelCharacterConfigError>False</ignoreIllegalLabelCharacterConfigError>
+</GravshipExport.ShipLayoutDefV2>
+</Defs>

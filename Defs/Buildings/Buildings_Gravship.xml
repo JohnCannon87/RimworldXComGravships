@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<ThingDef ParentName="ThrusterBase">
+    <defName>SectoidThruster</defName>
+    <label>sectoid thruster</label>
+    <description>The power source of UFOs is an anti-matter reactor which uses Elerium-115 (element 115) to generate powerful gravity waves as well as other forms of energy. The conversion of matter to energy is an incredible 99% efficient, therefore tiny quantities of Elerium produce a hug amount of power.</description>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <texPath>Things/Building/SectoidThruster/SectoidThruster</texPath>
+      <drawSize>(1, 1)</drawSize>
+      <shadowData>
+        <volume>(1, 1, 1)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>Things/Building/SectoidThruster/SectoidThruster_ui</uiIconPath>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>-10</Beauty>
+      <WorkToBuild>10000</WorkToBuild>
+      <Mass>20</Mass>
+    </statBases>
+    <size>(1, 1)</size>
+    <constructionSkillPrerequisite>12</constructionSkillPrerequisite>
+    <costList>
+      <Steel>250</Steel>
+      <ComponentIndustrial>5</ComponentIndustrial>
+      <Uranium>200</Uranium>
+    </costList>
+    <placeWorkers Inherit="False">
+        <li>XCOMShips.PlaceWorker_IndoorCapableGravshipThruster</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>StandardGravtech</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_GravshipThruster">
+        <statOffsets>
+          <GravshipRange>10</GravshipRange>
+        </statOffsets>
+        <componentTypeDef>Thruster</componentTypeDef>
+        <exclusionAreaSize>(0, 0, 0)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, 0)</exclusionAreaOffset>
+        <directionInfluence>20</directionInfluence>
+        <flameSize>0.0</flameSize>
+        <flameOffsetsPerDirection>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+        </flameOffsetsPerDirection>
+        <flameShaderType>MoteGlow</flameShaderType>
+        <flameShaderParameters>
+          <_MainTex>/Things/Mote/SmallThruster_Burn</_MainTex>
+        </flameShaderParameters>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>4</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+        <exhaustSettings>
+          <exhaustFleckDef>GravshipThrusterExhaust</exhaustFleckDef>
+          <emissionsPerSecond>0.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0</spawnRadiusRange>
+          <velocity>(0.0,0.0,-20.0)</velocity>
+          <velocityRotationRange>-10.0~10.0</velocityRotationRange>
+          <velocityMultiplierRange>0.8~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-180.0~180.0</rotationOverTimeRange>
+          <scaleRange>1.5~3.0</scaleRange>
+        </exhaustSettings>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlant</compClass>
+        <basePowerConsumption>-500</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <modExtensions>
+        <li Class="XCOMShips.IndoorThrusterExtension">
+            <canOperateIndoors>true</canOperateIndoors>
+        </li>
+    </modExtensions>
+  </ThingDef>
+
+</Defs>

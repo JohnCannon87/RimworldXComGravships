@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>XCOM Ships</name>
+  <author>Arcjc</author>
+  <packageId>arcjc.xcomships</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description><![CDATA[Modifies the starting ship for the Gravship scenario. Exported using Gravship Export.]]></description>
+  <modDependencies>
+    <li>
+      <packageId>Arcjc007.GravshipExporter</packageId>
+      <displayName>Gravship Exporter</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3573188050</steamWorkshopUrl>
+      <downloadUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3573188050</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>Arcjc007.GravshipExporter</li>
+  </loadAfter>
+</ModMetaData>
