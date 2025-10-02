@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>XCom Materials</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="SectoidThruster"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>250</Steel>
+          <ComponentIndustrial>5</ComponentIndustrial>
+          <Elerium>10</Elerium>
+        </costList>
+      </value>
+    </match>
+  </Operation>
+</Patch>

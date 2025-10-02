@@ -17,5 +17,6 @@
   </modDependencies>
   <loadAfter>
     <li>Arcjc007.GravshipExporter</li>
+    <li>Arcjc007.XComMaterials</li>
   </loadAfter>
 </ModMetaData>

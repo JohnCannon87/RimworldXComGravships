@@ -8,6 +8,9 @@ These thrusters work just the same as the normal small thruster and can be built
 
 Needs my other mod [Gravship Exporter](https://steamcommunity.com/sharedfiles/filedetails/?id=3576790938]) to be added to your game at which point you can start your adventure with one of these alien vessels.
 
+If my other mod [XCom Materials](https://steamcommunity.com/sharedfiles/filedetails/?id=3578950748) is installed Alien Alloys will be used for parts of the ship where possible, and the Sectoid Thrusters need Elerium to build
+If [Stuffable GravshipHulls](https://steamcommunity.com/sharedfiles/filedetails/?id=3534529492&searchtext=stuffed+substructure) is installed with the above you'll get Alien Alloy hulls
+If [Stuffable Security Door](https://steamcommunity.com/sharedfiles/filedetails/?id=3266713951) is installed with the above you'll get Alien Alloy Barricades
 # Ship Details
 
 ## Abductor
