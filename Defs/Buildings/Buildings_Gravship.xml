@@ -9,9 +9,6 @@
       <graphicClass>Graphic_Multi</graphicClass>
       <texPath>Things/Building/SectoidThruster/SectoidThruster</texPath>
       <drawSize>(1, 1)</drawSize>
-      <shadowData>
-        <volume>(1, 1, 1)</volume>
-      </shadowData>
     </graphicData>
     <uiIconPath>Things/Building/SectoidThruster/SectoidThruster_ui</uiIconPath>
     <statBases>

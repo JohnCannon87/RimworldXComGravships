@@ -14,7 +14,7 @@ namespace XCOMShips
                 // Force outdoors=true so all other logic treats it as such
                 var field = AccessTools.Field(typeof(CompGravshipThruster), "outdoors");
                 field.SetValue(__instance, true);
-                Log.Message("[IndoorThruster] Forced outdoors=true for indoor-capable thruster.");
+                //jcLog.Message("[IndoorThruster] Forced outdoors=true for indoor-capable thruster.");
                 return false; // skip original method entirely
             }
 
