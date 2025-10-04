@@ -2,6 +2,85 @@
 <Defs>
 
 <ThingDef ParentName="ThrusterBase">
+    <defName>IonBeamAccelerators</defName>
+    <label>ion-beam accelerators</label>
+    <description>Alien flying submarines rely on complex power systems to drive them at incredible speed through the deeps. The basis for their technology is the ION DISPLACER, utilising Zrbite as a catalyst, the engines displae 100 times their own volume in water per second. This enormous power means that the aiens' are capable of outrunning most Earth subs. We can replicate this system of propulsion using aqua-plastics and Zrbite power cells.</description>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <texPath>Things/Building/IonBeamAccelerators/IonBeamAccelerators</texPath>
+      <drawSize>(2, 1)</drawSize>
+    </graphicData>
+    <uiIconPath>Things/Building/IonBeamAccelerators/IonBeamAccelerators_ui</uiIconPath>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <Flammability>0</Flammability>
+      <Beauty>-8</Beauty>
+      <WorkToBuild>13200</WorkToBuild>
+      <Mass>40</Mass>
+    </statBases>
+    <size>(2, 1)</size>
+    <constructionSkillPrerequisite>14</constructionSkillPrerequisite>
+    <costList>
+      <Steel>200</Steel>
+      <BlocksVacstone>80</BlocksVacstone>
+      <ComponentIndustrial>8</ComponentIndustrial>
+      <Uranium>200</Uranium>
+    </costList>
+    <placeWorkers Inherit="False">
+        <li>XCOMShips.PlaceWorker_IndoorCapableGravshipThruster</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>AdvancedGravtech</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_GravshipThruster">
+        <statOffsets>
+          <GravshipRange>16</GravshipRange>
+        </statOffsets>
+        <componentTypeDef>Thruster</componentTypeDef>
+        <exclusionAreaSize>(0, 0, 0)</exclusionAreaSize>
+        <exclusionAreaOffset>(0, 0, 0)</exclusionAreaOffset>
+        <directionInfluence>20</directionInfluence>
+        <flameSize>0.0</flameSize>
+        <flameOffsetsPerDirection>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+          <li>(0, 0, 0)</li>
+        </flameOffsetsPerDirection>
+        <flameShaderType>MoteGlow</flameShaderType>
+        <flameShaderParameters>
+          <_MainTex>/Things/Mote/SmallThruster_Burn</_MainTex>
+        </flameShaderParameters>
+        <requiresLOS>false</requiresLOS>
+        <maxSimultaneous>8</maxSimultaneous>
+        <maxDistance>500</maxDistance>
+        <exhaustSettings>
+          <exhaustFleckDef>GravshipThrusterExhaust</exhaustFleckDef>
+          <emissionsPerSecond>0.0</emissionsPerSecond>
+          <spawnRadiusRange>0.0</spawnRadiusRange>
+          <velocity>(0.0,0.0,-20.0)</velocity>
+          <velocityRotationRange>-10.0~10.0</velocityRotationRange>
+          <velocityMultiplierRange>0.8~1.2</velocityMultiplierRange>
+          <rotationOverTimeRange>-180.0~180.0</rotationOverTimeRange>
+          <scaleRange>1.5~3.0</scaleRange>
+        </exhaustSettings>
+      </li>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlant</compClass>
+        <basePowerConsumption>-500</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <modExtensions>
+        <li Class="XCOMShips.IndoorThrusterExtension">
+            <canOperateIndoors>true</canOperateIndoors>
+        </li>
+    </modExtensions>
+  </ThingDef>
+
+<ThingDef ParentName="ThrusterBase">
     <defName>SectoidThruster</defName>
     <label>sectoid thruster</label>
     <description>The power source of UFOs is an anti-matter reactor which uses Elerium-115 (element 115) to generate powerful gravity waves as well as other forms of energy. The conversion of matter to energy is an incredible 99% efficient, therefore tiny quantities of Elerium produce a hug amount of power.</description>

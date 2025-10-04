@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Only run this if XCOMMaterials mod is loaded -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>XCom Materials</li>
+    </mods>
+
+    <match Class="PatchOperationReplace">
+      <xpath>//GravshipExport.ShipLayoutDefV2[starts-with(./defName, "Aquatoid_")]//stuffDef[text()="Steel"]</xpath>
+      <value>
+        <stuffDef>BlocksAquaPlastics</stuffDef>
+      </value>
+    </match>
+  </Operation>
+</Patch>

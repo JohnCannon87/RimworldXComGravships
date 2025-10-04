@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>XCom Materials</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="IonBeamAccelerators"]/costList</xpath>
+      <value>
+        <costList>
+          <Steel>200</Steel>
+          <BlocksVacstone>80</BlocksVacstone>
+          <ComponentIndustrial>8</ComponentIndustrial>
+          <Zrbite>10</Zrbite>
+        </costList>
+      </value>
+    </match>
+  </Operation>
+</Patch>

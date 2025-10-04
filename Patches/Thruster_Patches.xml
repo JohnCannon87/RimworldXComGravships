@@ -4,6 +4,7 @@
     <xpath>Defs/ThingDef[defName="GravEngine"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities</xpath>
     <value>
         <li>SectoidThruster</li>
+        <li>IonBeamAccelerators</li>
     </value>
   </Operation>
 
@@ -16,7 +17,23 @@
         <facilityQualityOffsets>
           <li>
             <key>SectoidThruster</key>
-            <value>0.12</value>
+            <value>0.04</value>
+          </li>
+        </facilityQualityOffsets>
+      </li>
+    </value>
+  </Operation>
+
+  <!-- Thruster Grav Ritual Quality -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]/comps</xpath>
+    <value>
+      <li Class="RitualOutcomeComp_GravshipFacilities">
+        <label>ion-beam accelerators</label>
+        <facilityQualityOffsets>
+          <li>
+            <key>IonBeamAccelerators</key>
+            <value>0.06</value>
           </li>
         </facilityQualityOffsets>
       </li>
