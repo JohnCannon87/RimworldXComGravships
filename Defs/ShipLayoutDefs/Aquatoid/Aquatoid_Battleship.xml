@@ -22,7 +22,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -140,7 +140,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -226,32 +226,32 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
-          <li>
-            <defName>HiddenConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
           <li>
             <defName>ShelfSmall</defName>
             <stuffDef>Steel</stuffDef>
             <rotInteger>1</rotInteger>
+          </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
           </li>
         </things>
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -335,7 +335,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -353,28 +353,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -456,7 +456,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -474,42 +474,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -567,7 +567,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -580,7 +580,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -593,7 +593,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -606,7 +606,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -637,7 +637,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -655,21 +655,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -682,35 +682,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -801,7 +801,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -814,7 +814,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -827,7 +827,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -854,21 +854,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -881,56 +881,56 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -961,7 +961,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -974,7 +974,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -987,7 +987,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1015,7 +1015,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1028,14 +1028,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -1062,49 +1062,49 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1117,7 +1117,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1130,14 +1130,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1150,7 +1150,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1181,7 +1181,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1194,14 +1194,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1233,13 +1233,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -1341,13 +1341,31 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
             <defName>GravshipHull</defName>
             <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef IsNull="True" />
+        <terrainStuff IsNull="True" />
+        <things>
           <li>
             <defName>PowerConduit</defName>
             <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -1445,25 +1463,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
+        <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -1472,27 +1493,6 @@
         <foundationStuff IsNull="True" />
         <terrainDef IsNull="True" />
         <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
         <things>
           <li>
             <defName>GravshipHull</defName>
@@ -1509,21 +1509,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1554,13 +1554,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -1568,7 +1568,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1581,77 +1581,77 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1682,7 +1682,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1695,21 +1695,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1740,7 +1740,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1753,7 +1753,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1766,7 +1766,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1810,7 +1810,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1823,91 +1823,91 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -1925,28 +1925,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2010,7 +2010,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2023,91 +2023,91 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2132,14 +2132,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2152,7 +2152,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2216,7 +2216,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2229,7 +2229,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2254,7 +2254,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2272,7 +2272,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2290,7 +2290,43 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2308,7 +2344,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2326,43 +2362,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2375,7 +2375,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2388,21 +2388,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2415,7 +2415,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2426,13 +2426,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -2527,7 +2527,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2540,14 +2540,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2572,7 +2572,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2585,7 +2585,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2598,7 +2598,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2611,7 +2611,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2624,7 +2624,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2637,7 +2637,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2655,42 +2655,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2701,13 +2701,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -2767,7 +2767,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2780,74 +2780,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -2872,7 +2819,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2890,7 +2872,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2908,7 +2890,25 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2926,7 +2926,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2944,7 +2944,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -2962,7 +2962,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3072,53 +3072,53 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
-          <li>
-            <defName>HiddenConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
           <li>
             <defName>HunterDroneTrap</defName>
             <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
+          <li>
+            <defName>HiddenConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
         </things>
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3136,7 +3136,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3154,35 +3154,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3200,49 +3200,49 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3255,7 +3255,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3273,7 +3273,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3291,7 +3291,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3309,7 +3309,25 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3327,7 +3345,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3345,7 +3363,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3363,7 +3381,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3381,7 +3399,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3399,25 +3417,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3435,7 +3435,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3448,7 +3448,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3488,7 +3488,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3506,42 +3506,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3554,7 +3554,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3572,28 +3572,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3611,56 +3611,56 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3673,14 +3673,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3693,14 +3693,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3713,14 +3713,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3733,14 +3733,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3753,28 +3753,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3808,7 +3808,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3826,35 +3826,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3867,14 +3867,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3892,7 +3892,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3910,7 +3910,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3928,7 +3928,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3946,7 +3946,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -3964,126 +3964,126 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4096,7 +4096,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4109,7 +4109,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -4120,13 +4120,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -4137,7 +4137,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4155,42 +4155,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4203,7 +4203,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4221,28 +4221,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4260,63 +4260,63 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4329,14 +4329,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4349,14 +4349,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4369,14 +4369,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4389,7 +4389,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4402,28 +4402,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4474,7 +4474,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4492,35 +4492,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4538,7 +4538,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4556,35 +4556,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4602,49 +4602,49 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4657,7 +4657,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4675,7 +4675,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4693,7 +4693,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4711,7 +4711,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4729,7 +4729,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4747,7 +4747,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4765,7 +4765,25 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4783,7 +4801,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4801,25 +4819,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4837,14 +4837,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4902,7 +4902,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -4915,74 +4915,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -5007,7 +4954,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5025,7 +5007,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5043,7 +5025,25 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5061,7 +5061,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5079,7 +5079,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5097,7 +5097,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5215,7 +5215,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5228,14 +5228,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -5260,7 +5260,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5273,7 +5273,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5286,7 +5286,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5299,7 +5299,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5312,7 +5312,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5325,7 +5325,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5343,7 +5343,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5356,7 +5356,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5369,28 +5369,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -5469,7 +5469,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5482,7 +5482,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -5507,7 +5507,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5525,7 +5525,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5543,7 +5543,25 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5561,7 +5579,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5579,7 +5597,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5597,53 +5615,35 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5656,7 +5656,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -5770,7 +5770,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5783,98 +5783,98 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5892,21 +5892,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5923,13 +5923,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -5972,7 +5972,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -5985,91 +5985,91 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6087,28 +6087,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6174,7 +6174,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6187,77 +6187,77 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6270,6 +6270,52 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
+          <li>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
+            <rotInteger>0</rotInteger>
+          </li>
+        </things>
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
+        <terrainStuff IsNull="True" />
+        <things />
+      </li>
+      <li>
+        <foundationDef>Substructure</foundationDef>
+        <foundationStuff IsNull="True" />
         <terrainDef IsNull="True" />
         <terrainStuff IsNull="True" />
         <things>
@@ -6288,53 +6334,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things />
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
-        <terrainStuff IsNull="True" />
-        <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
-          <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
-            <rotInteger>0</rotInteger>
-          </li>
-        </things>
-      </li>
-      <li>
-        <foundationDef>Substructure</foundationDef>
-        <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6347,7 +6347,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6360,7 +6360,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6604,7 +6604,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6622,14 +6622,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6642,14 +6642,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -6674,7 +6674,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6687,14 +6687,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6722,7 +6722,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6735,7 +6735,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6748,7 +6748,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -6775,21 +6775,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6802,7 +6802,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6815,49 +6815,49 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -6867,36 +6867,36 @@
         <terrainDef IsNull="True" />
         <terrainStuff IsNull="True" />
         <things>
-          <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
-            <rotInteger>0</rotInteger>
-          </li>
           <li>
             <defName>PowerConduit</defName>
             <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
+          <li>
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
+            <rotInteger>0</rotInteger>
+          </li>
         </things>
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6924,7 +6924,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6937,14 +6937,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
@@ -6971,14 +6971,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -6991,7 +6991,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7004,14 +7004,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7024,42 +7024,42 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7090,7 +7090,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7103,7 +7103,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7116,7 +7116,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7144,7 +7144,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7157,7 +7157,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7170,7 +7170,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7183,7 +7183,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7214,7 +7214,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7227,14 +7227,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7247,21 +7247,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7274,21 +7274,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7323,13 +7323,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -7383,13 +7383,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -7397,7 +7397,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7410,14 +7410,14 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7430,7 +7430,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7443,21 +7443,21 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7520,13 +7520,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -7534,7 +7534,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7547,28 +7547,28 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things />
       </li>
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7633,13 +7633,13 @@
         <terrainStuff IsNull="True" />
         <things>
           <li>
-            <defName>GravshipHull</defName>
-            <stuffDef>Steel</stuffDef>
+            <defName>PowerConduit</defName>
+            <stuffDef IsNull="True" />
             <rotInteger>0</rotInteger>
           </li>
           <li>
-            <defName>PowerConduit</defName>
-            <stuffDef IsNull="True" />
+            <defName>GravshipHull</defName>
+            <stuffDef>Steel</stuffDef>
             <rotInteger>0</rotInteger>
           </li>
         </things>
@@ -7647,7 +7647,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7665,7 +7665,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7678,7 +7678,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7764,7 +7764,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
@@ -7882,7 +7882,7 @@
       <li>
         <foundationDef>Substructure</foundationDef>
         <foundationStuff IsNull="True" />
-        <terrainDef IsNull="True" />
+        <terrainDef>MetalTile</terrainDef>
         <terrainStuff IsNull="True" />
         <things>
           <li>
